@@ -1,0 +1,8 @@
+// write settings.json file
+{
+    "editor.tabSize": 4,
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 1000,
+    "editor.formatOnSave": true,
+    "terminal.integrated.fontSize": 14
+}
